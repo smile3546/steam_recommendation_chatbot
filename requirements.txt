@@ -1,0 +1,19 @@
+# Data Processing
+pandas>=2.0.0
+
+# Recommendation System & ML
+scikit-learn>=1.2.0
+
+# NLP Sentiment Analysis
+textblob>=0.17.1
+
+# LLM & RAG Framework
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-google-genai>=1.0.0
+
+# UI Framework
+streamlit>=1.30.0
+
+# Utilities
+python-dotenv>=1.0.0
